@@ -45,4 +45,4 @@ Claude Certified Architect · Accenture Above & Beyond (FY26 Q2) · Quant-Tech A
 ### 📫 Contact
 
 Open to conversations about AI in financial services: roles, projects and speaking.<br/>
-✉️ 06.sshukla@gmail.com
+🌐 [salonishukla.vercel.app](https://salonishukla.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/saloni-shukla-data/) · ✉️ 06.sshukla@gmail.com
