@@ -1,41 +1,48 @@
 <h1 align="center">Saloni Shukla</h1>
 <p align="center">
-  <b>AI Engineer · Data Science Consultant @ Accenture Strategy &amp; Consulting</b><br/>
-  Generative AI · AI agents · applied machine learning for banking &amp; financial services (BFSI)
+  <b>AI Engineer for Financial Services</b><br/>
+  Production GenAI, agents and large-scale data systems for banks, insurers and investors
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-GenAI%20%C2%B7%20AI%20Agents%20%C2%B7%20ML-6E40C9?style=flat-square" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Domain-BFSI-0A66C2?style=flat-square" alt="Domain"/>
-  <img src="https://img.shields.io/badge/Based%20in-Mumbai-555?style=flat-square" alt="Location"/>
+  <img src="https://img.shields.io/badge/Experience-5.5%2B%20years-1f3a5f?style=flat-square" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Claude-Certified%20Architect-6E40C9?style=flat-square" alt="Claude Certified Architect"/>
+  <img src="https://img.shields.io/badge/MS-Data%20Science-0A66C2?style=flat-square" alt="MS Data Science"/>
+  <img src="https://img.shields.io/badge/Based%20in-Mumbai-555?style=flat-square" alt="Mumbai"/>
 </p>
 
 ---
 
-### About me
+### What I do
 
-I'm a data science consultant at **Accenture Strategy & Consulting** working on data and analytics problems in **BFSI**. I build with **generative AI and LLM agents**, and I care most about AI that understands its domain and solves real business problems.
+I take AI in financial services from architecture to production and make it hold up at scale. In finance the real question isn't how accurate a model is but **what its mistakes cost**, so that's what I design for.
 
-🔭 My current work is in the pinned repos below.
+### Highlights
 
-### 🧰 Toolkit
+- 🏦 **Entity resolution at bank scale**: architected and shipped a Databricks + AWS platform that resolves **600M+ records** from 14+ data vendors into unified entities. It's live in production at a global tier-1 bank, using blocking over **40B+ candidate pairs**, graph clustering, and LLM embeddings with vector search.
+- 📄 **Document AI for insurance**: automated claim adjudication across 1,000-page hospital tariffs, cutting manual intervention by **30%**.
+- 💳 **Lending & credit analytics**: found **₹200 crore/month** in lending opportunities while keeping long-term delinquency under 10%; used bureau data to lift targeting efficiency by 15%.
+- 🎯 **Retail banking ML**: scored 2.5 crore customers to find 33 lakh high-propensity borrowers, improving campaign effectiveness by **25%**.
+- 🚗 **Insurance computer vision**: raised a claims-photo model from 86% to **95%** accuracy and image-processing throughput by 40%, deployed for live clients.
 
-**AI / LLM:** LLM agents & tool use · Generative AI · prompt &amp; context design<br/>
-**Data science:** Python · pandas · NumPy · scikit-learn · statsmodels · Jupyter<br/>
-**ML techniques:** logistic regression &amp; RFE · tree ensembles · SVM / KNN · anomaly detection (Isolation Forest, LOF) · PCA, VIF<br/>
-**Apps & viz:** Streamlit · Plotly · Altair · Folium · Seaborn
+*Client work is confidential. The repos below are personal and learning projects; my current work is pinned.*
 
-### 📂 Selected work
+### 🧰 Stack
 
-| Project | Domain | Highlights |
-|---|---|---|
-| [Lead Scoring Model](https://github.com/salonishukla206/Lead-Scoring-Module-IIITB) | Sales / EdTech | Logistic regression with RFE + VIF on 9,240 leads; tuned the probability cutoff to rank which leads to call first |
-| [Credit Card Fraud Detection](https://github.com/salonishukla206/Credit_Card_Fraud_Detection) | BFSI / Risk | Unsupervised anomaly detection on heavily imbalanced card transactions (Isolation Forest vs Local Outlier Factor) |
-| [Travelling Town: NYC Taxi Fleet Analytics](https://github.com/salonishukla206/NYC-Taxi-Fleet-Data-Analysis) | Mobility | Streamlit web app with interactive maps that helps small taxi operators choose where and when to drive |
-| [Binary Classification with Blind Features](https://github.com/salonishukla206/BinaryClassification_EDA_with_Python) | ML method | 57 unlabeled features: full EDA, VIF, feature importance and PCA before modelling |
-| [Olist E-commerce EDA](https://github.com/salonishukla206/Olist_data_set_kaggle) | Retail | Merged geolocation + order data for Brazil's Olist marketplace; geo-cleaning and map-based exploration |
+**Production AI:** OpenAI API · Claude (Bedrock) · LLM agents & tool use · embeddings & vector search (OpenSearch) · document AI (OCR, Textract)<br/>
+**Data at scale:** Databricks · Spark · entity resolution (blocking, graph clustering) · SQL · Snowflake<br/>
+**Cloud & platform:** AWS (ECS, Lambda, SQS, S3) · cross-cloud networking · FastAPI · Git<br/>
+**ML:** XGBoost · scikit-learn · deep learning for vision & NLP · evaluation on imbalanced, high-stakes data
 
-### 📫 Let's connect
+### 🎤 Speaking & writing
 
-Open to conversations about **AI agents and GenAI in financial services**.
+I explain how AI works, and why it fails, when real money is on the line. Topics: *why AI demos fail in banks and what actually ships*, *testing AI where mistakes cost money*, and *from data analyst to AI engineer, learning in public*.
 
-- ✉️ 06.sshukla@gmail.com
+### 🎓 Education & recognition
+
+MS Data Science (Merit), Liverpool John Moores University · Executive PG, Data Science (Deep Learning), IIIT Bangalore · BTech ECE<br/>
+Claude Certified Architect · Accenture Above & Beyond (FY26 Q2) · Quant-Tech Award 2022–23
+
+### 📫 Contact
+
+Open to conversations about AI in financial services: roles, projects and speaking.<br/>
+✉️ 06.sshukla@gmail.com
